@@ -12,6 +12,6 @@ public class CubeFilter {
             .filter(n -> n > 50)
             .collect(Collectors.toList());
 
-        System.out.println(result);
+        System.out.println(result); // printing the results and the values
     }
 }
